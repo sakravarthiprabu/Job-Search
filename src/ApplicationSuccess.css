@@ -1,0 +1,57 @@
+.success-container {
+  max-width: 600px;
+  margin: auto;
+  margin-top: 100px;
+  text-align: center;
+  padding: 30px;
+  border-radius: 12px;
+  background-color: #f0fff4;
+  border: 1px solid #c6f6d5;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+.success-icon {
+  font-size: 60px;
+  color: #38a169;
+  margin-bottom: 20px;
+}
+
+.success-container h2 {
+  color: #2f855a;
+  margin-bottom: 10px;
+}
+
+.success-container p {
+  font-size: 16px;
+  color: #2d3748;
+}
+
+.back-home {
+  margin-top: 20px;
+  background-color: #38a169;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.back-home:hover {
+  background-color: #2f855a;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

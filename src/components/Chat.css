@@ -1,0 +1,56 @@
+/* pages/Chat.css */
+.chat-container {
+  padding: 2rem;
+  max-width: 600px;
+  margin: auto;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.chat-header {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+.chat-box {
+  background-color: #f4f6f8;
+  border-radius: 10px;
+  padding: 1rem;
+  height: 400px;
+  overflow-y: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.chat-message {
+  margin: 0.8rem 0;
+  max-width: 75%;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  position: relative;
+  line-height: 1.4;
+}
+
+.chat-message.left {
+  background-color: #d6eaff;
+  align-self: flex-start;
+  text-align: left;
+  margin-right: auto;
+}
+
+.chat-message.right {
+  background-color: #e4ffe1;
+  align-self: flex-end;
+  text-align: right;
+  margin-left: auto;
+}
+
+.chat-sender {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #555;
+}
+
+.chat-text {
+  margin: 0;
+}

@@ -1,0 +1,230 @@
+.job-detail-container {
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.job-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.back-icon {
+  font-size: 20px;
+  cursor: pointer;
+  color: #333;
+}
+
+.verified-icon {
+  color: #28a745;
+  font-size: 20px;
+  margin-left: 6px;
+}
+
+.company-info-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f3f4f6;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.company-icon {
+  font-size: 30px;
+  margin-right: 10px;
+  color: #007bff;
+}
+
+.company-site-button {
+  padding: 6px 12px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.job-detail-body p {
+  font-size: 15px;
+  color: #333;
+  margin: 8px 0;
+}
+
+.description-box {
+  background-color: #fafafa;
+  border-left: 5px solid #007bff;
+  padding: 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-top: 10px;
+  white-space: pre-wrap;
+}
+
+.desc-label {
+  margin-top: 16px;
+  font-weight: bold;
+}
+
+.apply-section {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.apply-button,
+.email-button {
+  background-color: #28a745;
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: background-color 0.3s;
+}
+
+.email-button {
+  background-color: #17a2b8;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.apply-button:hover {
+  background-color: #218838;
+}
+
+.email-button:hover {
+  background-color: #138496;
+}
+
+.error-msg {
+  text-align: center;
+  color: red;
+  padding: 40px;
+  font-weight: bold;
+}
+/* ...existing styles remain... */
+
+.resume-section {
+  margin-top: 30px;
+  background-color: #f7f9fc;
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid #e1e1e1;
+}
+
+.resume-section h3 {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.resume-upload {
+  display: block;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  width: 100%;
+}
+
+.message-box {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-size: 14px;
+  background-color: #fff;
+  margin-bottom: 12px;
+}
+
+.submit-button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #0056b3;
+}
+
+.job-description-section {
+  margin-top: 20px;
+}
+
+.job-description-section h3 {
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.description-box {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  line-height: 1.6;
+  max-height: 300px;
+  overflow-y: auto;
+  white-space: pre-line;
+}
+
+.mini-notification-popup {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  z-index: 3000;
+  animation: fadeIn 0.5s ease-in-out;
+  font-size: 14px;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+  }
+}

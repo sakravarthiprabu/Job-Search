@@ -1,0 +1,163 @@
+
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "company_name": "TechCorp",
+    "candidate_required_location": "Remote",
+    "category": "Development",
+    "url": "https://example.com/job/frontend"
+  },
+  {
+    "id": 2,
+    "title": "Backend Developer",
+    "company_name": "InnovateX",
+    "candidate_required_location": "USA",
+    "category": "Development",
+    "url": "https://example.com/job/backend"
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "company_name": "CreativeStudio",
+    "candidate_required_location": "India",
+    "category": "Design",
+    "url": "https://example.com/job/uiux"
+  },
+  {
+    "id": 4,
+    "title": "DevOps Engineer",
+    "company_name": "CloudNet",
+    "candidate_required_location": "Canada",
+    "category": "Infrastructure",
+    "url": "https://example.com/job/devops"
+  },
+  {
+    "id": 5,
+    "title": "Project Manager",
+    "company_name": "BuildWise",
+    "candidate_required_location": "UK",
+    "category": "Management",
+    "url": "https://example.com/job/pm"
+  },
+  {
+    "id": 6,
+    "title": "Data Analyst",
+    "company_name": "DataMinds",
+    "candidate_required_location": "Remote",
+    "category": "Analytics",
+    "url": "https://example.com/job/data-analyst"
+  },
+  {
+    "id": 7,
+    "title": "Mobile App Developer",
+    "company_name": "AppFusion",
+    "candidate_required_location": "USA",
+    "category": "Development",
+    "url": "https://example.com/job/mobile"
+  },
+  {
+    "id": 8,
+    "title": "Product Designer",
+    "company_name": "DesignNest",
+    "candidate_required_location": "Germany",
+    "category": "Design",
+    "url": "https://example.com/job/product-designer"
+  },
+  {
+    "id": 9,
+    "title": "Cybersecurity Specialist",
+    "company_name": "SecureTech",
+    "candidate_required_location": "Remote",
+    "category": "Security",
+    "url": "https://example.com/job/cybersecurity"
+  },
+  {
+    "id": 10,
+    "title": "QA Engineer",
+    "company_name": "QualityFirst",
+    "candidate_required_location": "India",
+    "category": "Testing",
+    "url": "https://example.com/job/qa"
+  },
+  {
+    "id": 11,
+    "title": "Marketing Executive",
+    "company_name": "BrandStorm",
+    "candidate_required_location": "Remote",
+    "category": "Marketing",
+    "url": "https://example.com/job/marketing"
+  },
+  {
+    "id": 12,
+    "title": "AI Engineer",
+    "company_name": "DeepIntellect",
+    "candidate_required_location": "USA",
+    "category": "AI/ML",
+    "url": "https://example.com/job/ai"
+  },
+  {
+    "id": 13,
+    "title": "Technical Writer",
+    "company_name": "DocuFlow",
+    "candidate_required_location": "UK",
+    "category": "Documentation",
+    "url": "https://example.com/job/writer"
+  },
+  {
+    "id": 14,
+    "title": "Systems Administrator",
+    "company_name": "SysPro",
+    "candidate_required_location": "Germany",
+    "category": "Infrastructure",
+    "url": "https://example.com/job/sysadmin"
+  },
+  {
+    "id": 15,
+    "title": "Blockchain Developer",
+    "company_name": "ChainBase",
+    "candidate_required_location": "Remote",
+    "category": "Blockchain",
+    "url": "https://example.com/job/blockchain"
+  },
+  {
+    "id": 16,
+    "title": "Content Strategist",
+    "company_name": "WriteWise",
+    "candidate_required_location": "Canada",
+    "category": "Marketing",
+    "url": "https://example.com/job/content"
+  },
+  {
+    "id": 17,
+    "title": "Game Developer",
+    "company_name": "PlayNext",
+    "candidate_required_location": "India",
+    "category": "Game Development",
+    "url": "https://example.com/job/game"
+  },
+  {
+    "id": 18,
+    "title": "Network Engineer",
+    "company_name": "NetSecure",
+    "candidate_required_location": "USA",
+    "category": "Networking",
+    "url": "https://example.com/job/network"
+  },
+  {
+    "id": 19,
+    "title": "Full Stack Developer",
+    "company_name": "StackWave",
+    "candidate_required_location": "Remote",
+    "category": "Development",
+    "url": "https://example.com/job/fullstack"
+  },
+  {
+    "id": 20,
+    "title": "Digital Marketing Analyst",
+    "company_name": "Adverto",
+    "candidate_required_location": "UK",
+    "category": "Marketing",
+    "url": "https://example.com/job/digital-marketing"
+  }
+]
