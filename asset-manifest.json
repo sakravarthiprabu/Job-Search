@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Job-Search/static/css/main.8164986e.css",
+    "main.js": "/Job-Search/static/js/main.a0ff428c.js",
+    "static/js/453.e1a1a3fe.chunk.js": "/Job-Search/static/js/453.e1a1a3fe.chunk.js",
+    "index.html": "/Job-Search/index.html",
+    "main.8164986e.css.map": "/Job-Search/static/css/main.8164986e.css.map",
+    "main.a0ff428c.js.map": "/Job-Search/static/js/main.a0ff428c.js.map",
+    "453.e1a1a3fe.chunk.js.map": "/Job-Search/static/js/453.e1a1a3fe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8164986e.css",
+    "static/js/main.a0ff428c.js"
+  ]
+}
